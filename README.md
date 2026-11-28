@@ -1,14 +1,29 @@
-# scigantic-facebase
+<h1 align="center">scigantic-facebase</h1>
+
+<p align="center">
+    <a href="https://github.com/Scigantic/scigantic-facebase/actions/workflows/ci.yml">
+        <img alt="CI" src="https://github.com/Scigantic/scigantic-facebase/actions/workflows/ci.yml/badge.svg" /></a>
+    <a href="https://pypi.org/project/scigantic-facebase/">
+        <img alt="PyPI" src="https://img.shields.io/pypi/v/scigantic-facebase" /></a>
+    <a href="https://pypi.org/project/scigantic-facebase/">
+        <img alt="PyPI - Python Version" src="https://img.shields.io/pypi/pyversions/scigantic-facebase" /></a>
+    <a href="https://github.com/Scigantic/scigantic-facebase/blob/main/LICENSE">
+        <img alt="License" src="https://img.shields.io/github/license/Scigantic/scigantic-facebase" /></a>
+</p>
 
 Search [FaceBase](https://www.facebase.org), the craniofacial research data hub, and read its open-access data from Python.
 
 FaceBase holds about 1,070 open datasets: micro-CT and light-sheet imaging, ChIP-seq and RNA-seq tracks, expression tables and more, from mouse, zebrafish, human and other models. This package is a typed layer over FaceBase's open metadata API and file store. No key or login is needed.
 
-```
-pip install scigantic-facebase
+Browse more open scientific datasets in the [Scigantic catalog](https://scigantic.com).
+
+## Installation
+
+```console
+$ pip install scigantic-facebase
 ```
 
-## Use
+## Quickstart
 
 ```python
 import scigantic_facebase as fb
